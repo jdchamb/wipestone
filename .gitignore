@@ -1,0 +1,8 @@
+result
+result-*
+.direnv/
+.envrc
+.DS_Store
+*.swp
+*.swo
+*~
